@@ -18,7 +18,7 @@
 
 I'm a Computer Engineering student at **Pillai College of Engineering, New Panvel**, passionate about building scalable, efficient, and user-friendly software applications.
 
-- 🎓 Pursuing **B.Tech in Computer Engineering (2027)** | Diploma in IT (87.94%).
+- 🎓 Pursuing **B.Tech in Computer Engineering (2027)**.
 - 💻 Focused on **Java Development, Full Stack Web Development, and Backend Engineering**.
 - 🚀 Experienced in building real-time and full-stack applications using **Java, Spring Boot, React.js, Node.js, Express.js, MySQL, and MongoDB**.
 - 🏆 **Top 5 Finalist** at HackNova National-Level Hackathon & **Round 2 Qualifier** at Mumbai Hacks.
