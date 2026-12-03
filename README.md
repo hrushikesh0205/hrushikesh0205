@@ -128,8 +128,6 @@ An AI-powered personal finance application designed to help users track expenses
 
 - 🥇 **Top 5 Finalist – HackNova National-Level Hackathon** (built SevaSetu in a 12-hour national sprint).
 - 🚀 **Round 2 Qualifier – Mumbai Hacks** (qualified among 500+ participating teams).
-- 💻 Solved **200+ Data Structures & Algorithms problems** in Java on LeetCode.
-
 ---
 
 ## 📚 Currently Learning
